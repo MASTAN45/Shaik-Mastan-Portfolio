@@ -18,7 +18,7 @@ export const personal = {
   photo:     '/images/profile/profile.jpg',
   aboutPhoto:'/images/profile/about.jpg',
   speakingPhoto: '/images/profile/speaking.jpg',
-  resume:    'https://drive.google.com/drive/folders/1ZINoQ1Nz-JIY74pJMv_5pZ8ZNGOTdonC?usp=drive_link',
+  resume:    '/Shaik_Mastan_Vali_Java_Developer_Resume.pdf',
   formspree: 'https://formspree.io/f/xvgbynzz',
   available: true,
   roles: ['Software Engineer', 'Java Developer', 'Java Full Stack Developer'],
