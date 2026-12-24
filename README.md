@@ -7,7 +7,7 @@
 A handcrafted, multi-page portfolio with real engineering case studies, built from scratch.<br/>
 No UI kit, no CSS framework, no template. Only three runtime dependencies.
 
-[![Live Site](https://img.shields.io/badge/Live-[mastanshaik.vercel.app](https://mastanshaik-portfolio.vercel.app/)-000?style=for-the-badge&logo=vercel)]([https://mastanshaik.vercel.app](https://mastanshaik-portfolio.vercel.app/))
+[![Live Site](https://img.shields.io/badge/Live-[[mastanshaik.vercel.app](https://mastanshaik-portfolio.vercel.app/)](https://mastanshaik-portfolio.vercel.app/)-000?style=for-the-badge&logo=vercel)]([https://mastanshaik.vercel.app](https://mastanshaik-portfolio.vercel.app/))
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![React Router](https://img.shields.io/badge/React_Router-7-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.com)
