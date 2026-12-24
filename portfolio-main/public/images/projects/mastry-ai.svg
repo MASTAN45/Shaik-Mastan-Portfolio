@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Mastry AI — resume, cover letter and interview preparation</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3efff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .line { fill: #e9e3fb; }
+      .fill { fill: none; stroke: #8b5cf6; stroke-width: 8; stroke-linecap: round; stroke-dasharray: 100 100; stroke-dashoffset: 100; }
+      .f1 { animation: f1 7s ease-in-out infinite; }
+      .f2 { animation: f2 7s ease-in-out infinite; }
+      .f3 { animation: f3 7s ease-in-out infinite; }
+      .f4 { animation: f4 7s ease-in-out infinite; }
+      .f5 { animation: f5 7s ease-in-out infinite; }
+      @keyframes f1 { 0%, 4% { stroke-dashoffset: 100; } 12%, 90% { stroke-dashoffset: 0; } 96%, 100% { stroke-dashoffset: 100; } }
+      @keyframes f2 { 0%, 12% { stroke-dashoffset: 100; } 20%, 90% { stroke-dashoffset: 0; } 96%, 100% { stroke-dashoffset: 100; } }
+      @keyframes f3 { 0%, 20% { stroke-dashoffset: 100; } 28%, 90% { stroke-dashoffset: 0; } 96%, 100% { stroke-dashoffset: 100; } }
+      @keyframes f4 { 0%, 28% { stroke-dashoffset: 100; } 36%, 90% { stroke-dashoffset: 0; } 96%, 100% { stroke-dashoffset: 100; } }
+      @keyframes f5 { 0%, 36% { stroke-dashoffset: 100; } 44%, 90% { stroke-dashoffset: 0; } 96%, 100% { stroke-dashoffset: 100; } }
+      .score { fill: none; stroke: url(#accent); stroke-width: 9; stroke-linecap: round; stroke-dasharray: 201; stroke-dashoffset: 201; transform: rotate(-90deg); transform-box: fill-box; transform-origin: center; animation: score 7s ease-out infinite; }
+      @keyframes score { 0%, 44% { stroke-dashoffset: 201; } 62%, 90% { stroke-dashoffset: 16; } 100% { stroke-dashoffset: 201; } }
+      .pct { opacity: 0; animation: pct 7s ease-out infinite; }
+      @keyframes pct { 0%, 55% { opacity: 0; } 62%, 90% { opacity: 1; } 100% { opacity: 0; } }
+      .bubble { opacity: 0; transform-box: fill-box; transform-origin: left bottom; }
+      .b1 { animation: b1 7s ease-out infinite; }
+      .b2 { transform-origin: right bottom; animation: b2 7s ease-out infinite; }
+      @keyframes b1 { 0%, 48% { opacity: 0; transform: scale(0.6); } 54%, 92% { opacity: 1; transform: scale(1); } 100% { opacity: 0; } }
+      @keyframes b2 { 0%, 64% { opacity: 0; transform: scale(0.6); } 70%, 92% { opacity: 1; transform: scale(1); } 100% { opacity: 0; } }
+      .spark { transform-box: fill-box; transform-origin: center; animation: spark 2.4s ease-in-out infinite; }
+      .spark.s2 { animation-delay: 1.2s; }
+      @keyframes spark { 0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.6; } 50% { transform: scale(1.1) rotate(45deg); opacity: 1; } }
+      .doc { animation: float 5s ease-in-out infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    </style>
+  </defs>
+
+  <rect x="20" y="20" width="360" height="360" rx="34" fill="url(#bg)"/>
+
+  <!-- back sheet: cover letter -->
+  <g transform="rotate(-7 160 210)">
+    <rect x="62" y="80" width="170" height="226" rx="16" fill="#ede9fe" stroke="#ddd6fe"/>
+  </g>
+
+  <!-- resume -->
+  <g class="doc">
+    <rect x="84" y="66" width="182" height="250" rx="18" fill="#fff" stroke="#e4dcfb" stroke-width="1.5"/>
+    <circle cx="118" cy="104" r="18" fill="url(#accent)"/>
+    <circle cx="118" cy="99" r="6.5" fill="#fff"/>
+    <path d="M106 115 a12 9 0 0 1 24 0 z" fill="#fff"/>
+    <rect x="146" y="92" width="92" height="10" rx="5" fill="#4c1d95"/>
+    <rect x="146" y="108" width="62" height="7" rx="3.5" fill="#c4b5fd"/>
+
+    <text x="104" y="148" font-size="10" font-weight="800" fill="#6d28d9" letter-spacing="1.5">EXPERIENCE</text>
+    <rect class="line" x="104" y="158" width="142" height="8" rx="4"/><path class="fill f1" pathLength="100" d="M108 162 H242"/>
+    <rect class="line" x="104" y="174" width="118" height="8" rx="4"/><path class="fill f2" pathLength="100" d="M108 178 H218"/>
+
+    <text x="104" y="208" font-size="10" font-weight="800" fill="#6d28d9" letter-spacing="1.5">SKILLS</text>
+    <rect class="line" x="104" y="218" width="134" height="8" rx="4"/><path class="fill f3" pathLength="100" d="M108 222 H234"/>
+    <rect class="line" x="104" y="234" width="96" height="8" rx="4"/><path class="fill f4" pathLength="100" d="M108 238 H196"/>
+    <rect class="line" x="104" y="250" width="124" height="8" rx="4"/><path class="fill f5" pathLength="100" d="M108 254 H224"/>
+
+    <rect x="104" y="276" width="70" height="22" rx="11" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="139" y="291" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Tailored</text>
+  </g>
+
+  <!-- ATS score ring -->
+  <g>
+    <circle cx="300" cy="118" r="44" fill="#fff" stroke="#ede9fe" stroke-width="1.5"/>
+    <circle cx="300" cy="118" r="32" fill="none" stroke="#ede9fe" stroke-width="9"/>
+    <circle class="score" cx="300" cy="118" r="32"/>
+    <text class="pct" x="300" y="124" font-size="17" font-weight="800" fill="#4c1d95" text-anchor="middle">92%</text>
+  </g>
+
+  <!-- interview chat -->
+  <g class="bubble b1">
+    <rect x="232" y="214" width="124" height="40" rx="14" fill="#fff" stroke="#ddd6fe" stroke-width="1.5"/>
+    <text x="246" y="238" font-size="11" font-weight="700" fill="#4c1d95">Tell me about…</text>
+  </g>
+  <g class="bubble b2">
+    <rect x="246" y="264" width="110" height="40" rx="14" fill="url(#accent)"/>
+    <text x="262" y="288" font-size="11" font-weight="700" fill="#fff">Great answer ✓</text>
+  </g>
+
+  <!-- sparkles -->
+  <path class="spark" d="M332 186 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#8b5cf6"/>
+  <path class="spark s2" d="M60 56 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#c4b5fd"/>
+</svg>

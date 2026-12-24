@@ -1,0 +1,18 @@
+/* Skills: groups, proficiency bars, learning */
+
+/* ════════════════════════════════ SKILLS ════════════════════════════════ */
+.skill-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.2rem; }
+.skill-head h3 { font-size: 1.02rem; }
+.skill-card .tag { cursor: default; white-space: normal; max-width: 100%; overflow-wrap: anywhere; line-height: 1.45; }
+.skill-card .tag:hover { color: var(--c); background: color-mix(in srgb, var(--c) 9%, transparent); border-color: color-mix(in srgb, var(--c) 32%, transparent); transform: translateY(-2px); }
+.prof { padding: 1.3rem 1.5rem; }
+.prof-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.prof-top b { font-weight: 600; font-size: 0.92rem; }
+.prof-top span { font-family: var(--ff-mono); font-size: 0.74rem; color: var(--blue); font-weight: 500; font-variant-numeric: tabular-nums; }
+.prof-track { background: var(--bg2); border-radius: 4px; height: 6px; margin-bottom: 0.7rem; overflow: hidden; }
+.prof-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--blue), var(--purple)); width: 0; transition: width 1.4s var(--ease); transition-delay: var(--d, 0s); }
+.prof-note { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--ink4); line-height: 1.55; }
+.learn-card { text-align: center; padding: 1.6rem 1.3rem; }
+.learn-card .icon-box { margin: 0 auto 0.85rem; }
+.learn-card b { display: block; font-size: 0.92rem; margin-bottom: 0.25rem; }
+.learn-card small { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--ink4); line-height: 1.6; display: block; }

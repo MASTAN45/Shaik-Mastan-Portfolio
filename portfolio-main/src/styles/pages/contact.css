@@ -1,0 +1,52 @@
+/* Contact: channels, form, profile card, socials */
+
+/* ════════════════════════════════ CONTACT ════════════════════════════════ */
+.contact-grid { display: grid; grid-template-columns: 1fr 350px; gap: 3.2rem; align-items: start; }
+.channel { padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; min-height: 132px; }
+.channel-k { display: flex; align-items: center; gap: 0.5rem; font-family: var(--ff-mono); font-size: 0.62rem; color: var(--ink4); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.4rem; }
+.channel-k svg { width: 15px; height: 15px; color: var(--c, var(--ink3)); }
+.channel-v { font-size: 0.9rem; font-weight: 600; color: var(--ink); word-break: break-all; }
+.channel-actions { display: flex; gap: 0.5rem; }
+.channel-actions .btn { flex: 1; }
+a.channel { color: inherit; }
+a.channel .go { font-size: 0.78rem; font-weight: 700; color: var(--c); display: flex; align-items: center; gap: 0.3rem; }
+a.channel .go svg { width: 14px; height: 14px; transition: transform 0.25s var(--ease); }
+a.channel:hover .go svg { transform: translate(2px,-2px); }
+
+.form { padding: clamp(1.4rem, 3vw, 2rem); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+.field label { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--ink4); letter-spacing: 0.1em; text-transform: uppercase; }
+.field input, .field textarea {
+  width: 100%; background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0.78rem 0.95rem; font-size: 0.92rem; color: var(--ink); outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.field textarea { resize: vertical; min-height: 140px; line-height: 1.6; }
+.field input::placeholder, .field textarea::placeholder { color: var(--ink4); }
+.field input:focus, .field textarea:focus { border-color: var(--blue); background: var(--surface); box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 14%, transparent); }
+.form-status { display: flex; align-items: center; gap: 0.55rem; border-radius: 10px; padding: 0.8rem 1rem; font-size: 0.86rem; margin-top: 1rem; }
+.form-status svg { width: 17px; height: 17px; flex-shrink: 0; }
+.form-status.ok  { background: var(--green-lt); border: 1px solid var(--green-bd); color: var(--green); }
+.form-status.err { background: var(--problem-bg); border: 1px solid var(--problem-bd); color: var(--problem-ink); }
+.spinner { width: 15px; height: 15px; border: 2px solid rgba(255,255,255,0.4); border-top-color: #fff; border-radius: 50%; animation: spin 0.7s linear infinite; }
+
+.profile-mini { display: flex; gap: 0.9rem; align-items: center; margin-bottom: 1.1rem; }
+.profile-mini img { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border); }
+.quick { display: flex; gap: 0.75rem; align-items: flex-start; padding-bottom: 0.75rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border); }
+.quick:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.quick svg { width: 16px; height: 16px; color: var(--ink3); flex-shrink: 0; margin-top: 0.2rem; }
+.quick .k { font-family: var(--ff-mono); font-size: 0.6rem; color: var(--ink4); }
+.quick .v { font-size: 0.83rem; color: var(--ink); font-weight: 500; }
+.promise { background: var(--blue-lt); border: 1px solid var(--blue-bd); border-radius: 16px; padding: 1.2rem 1.4rem; }
+.promise b { font-family: var(--ff-display); color: var(--blue); display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.4rem; }
+.promise b svg { width: 16px; height: 16px; }
+.promise p { font-size: 0.83rem; color: var(--ink2); line-height: 1.7; }
+.socials { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.social-btn {
+  width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center;
+  background: var(--bg); border: 1px solid var(--border); color: var(--ink3);
+  transition: all 0.25s var(--ease);
+}
+.social-btn svg { width: 17px; height: 17px; }
+.social-btn:hover { color: #fff; background: var(--blue); border-color: var(--blue); transform: translateY(-3px); }

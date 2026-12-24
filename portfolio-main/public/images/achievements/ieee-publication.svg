@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Research publication — A Deep Learning Approach to Oral Cancer Detection Using Swin Transformers</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00629b"/>
+      <stop offset="1" stop-color="#002b45"/>
+    </linearGradient>
+    <linearGradient id="patch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9c8b8"/>
+      <stop offset="1" stop-color="#e9917a"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .win { fill: none; stroke: #7dd3fc; stroke-width: 3; animation: shift 6s ease-in-out infinite; }
+      @keyframes shift { 0%, 40% { transform: translate(0, 0); } 50%, 90% { transform: translate(36px, 36px); } 100% { transform: translate(0, 0); } }
+      .att { animation: att 3s ease-in-out infinite; }
+      .att.a2 { animation-delay: 1s; } .att.a3 { animation-delay: 2s; }
+      @keyframes att { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <circle cx="690" cy="70" r="190" fill="#38bdf8" opacity="0.08"/>
+
+  <!-- paper -->
+  <g transform="rotate(-4 220 250)">
+    <rect x="70" y="70" width="290" height="370" rx="14" fill="#ffffff"/>
+    <rect x="96" y="98" width="238" height="12" rx="6" fill="#0f2a44"/>
+    <rect x="120" y="118" width="190" height="12" rx="6" fill="#0f2a44"/>
+    <rect x="150" y="142" width="130" height="7" rx="3.5" fill="#94a3b8"/>
+    <g fill="#cbd5e1">
+      <rect x="96" y="168" width="110" height="6" rx="3"/><rect x="224" y="168" width="110" height="6" rx="3"/>
+      <rect x="96" y="182" width="104" height="6" rx="3"/><rect x="224" y="182" width="98" height="6" rx="3"/>
+      <rect x="96" y="196" width="110" height="6" rx="3"/><rect x="224" y="196" width="110" height="6" rx="3"/>
+      <rect x="96" y="210" width="92" height="6" rx="3"/><rect x="224" y="210" width="104" height="6" rx="3"/>
+    </g>
+    <!-- figure: accuracy bars -->
+    <rect x="96" y="232" width="238" height="96" rx="8" fill="#f1f5f9"/>
+    <rect x="114" y="290" width="22" height="26" rx="3" fill="#93c5fd"/>
+    <rect x="146" y="274" width="22" height="42" rx="3" fill="#60a5fa"/>
+    <rect x="178" y="260" width="22" height="56" rx="3" fill="#3b82f6"/>
+    <rect x="210" y="248" width="22" height="68" rx="3" fill="#00629b"/>
+    <path d="M250 300 L 270 284 L 290 288 L 316 252" fill="none" stroke="#e9917a" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#cbd5e1">
+      <rect x="96" y="344" width="110" height="6" rx="3"/><rect x="224" y="344" width="110" height="6" rx="3"/>
+      <rect x="96" y="358" width="100" height="6" rx="3"/><rect x="224" y="358" width="92" height="6" rx="3"/>
+      <rect x="96" y="372" width="110" height="6" rx="3"/><rect x="224" y="372" width="106" height="6" rx="3"/>
+      <rect x="96" y="386" width="84" height="6" rx="3"/><rect x="224" y="386" width="110" height="6" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Swin-style shifted windows over an image patch grid -->
+  <g transform="translate(420 92)">
+    <rect x="-14" y="-14" width="200" height="200" rx="18" fill="#ffffff" opacity="0.08"/>
+    <g>
+      <rect x="0" y="0" width="172" height="172" rx="10" fill="url(#patch)"/>
+      <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5">
+        <path d="M43 0 V172 M86 0 V172 M129 0 V172 M0 43 H172 M0 86 H172 M0 129 H172"/>
+      </g>
+      <rect class="att"    x="43" y="43" width="43" height="43" fill="#ffffff" opacity="0.5"/>
+      <rect class="att a2" x="86" y="86" width="43" height="43" fill="#ffffff" opacity="0.5"/>
+      <rect class="att a3" x="0"  y="129" width="43" height="43" fill="#ffffff" opacity="0.5"/>
+      <rect class="win" x="2" y="2" width="82" height="82" rx="6"/>
+      <rect class="win" x="88" y="88" width="82" height="82" rx="6"/>
+    </g>
+  </g>
+
+  <!-- labels -->
+  <text x="420" y="320" font-size="15" font-weight="700" fill="#7dd3fc" letter-spacing="3">IEEE · IECCT 2026</text>
+  <text x="420" y="356" font-size="27" font-weight="800" fill="#ffffff">Oral Cancer Detection</text>
+  <text x="420" y="388" font-size="27" font-weight="800" fill="#ffffff">with Swin Transformers</text>
+  <text class="mono" x="420" y="420" font-size="13" fill="#bae6fd" opacity="0.85">Accuracy · Precision · Recall · F1</text>
+</svg>

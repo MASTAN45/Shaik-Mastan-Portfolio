@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>AutoMedix — Core Java hospital management console</title>
+  <defs>
+    <linearGradient id="term" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1d2e"/>
+      <stop offset="1" stop-color="#0a1422"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <clipPath id="c1"><rect class="t1" x="56" y="112" width="290" height="22"/></clipPath>
+    <clipPath id="c2"><rect class="t2" x="56" y="144" width="290" height="22"/></clipPath>
+    <clipPath id="c3"><rect class="t3" x="56" y="176" width="290" height="22"/></clipPath>
+    <clipPath id="c4"><rect class="t4" x="56" y="208" width="290" height="22"/></clipPath>
+    <clipPath id="c5"><rect class="t5" x="56" y="240" width="290" height="22"/></clipPath>
+    <style>
+      text { font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 12.5px; }
+      .t1, .t2, .t3, .t4, .t5 { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); }
+      .t1 { animation: t1 8s steps(28) infinite; }
+      .t2 { animation: t2 8s steps(28) infinite; }
+      .t3 { animation: t3 8s steps(28) infinite; }
+      .t4 { animation: t4 8s steps(28) infinite; }
+      .t5 { animation: t5 8s steps(28) infinite; }
+      @keyframes t1 { 0%, 3% { transform: scaleX(0); } 13%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+      @keyframes t2 { 0%, 16% { transform: scaleX(0); } 26%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+      @keyframes t3 { 0%, 29% { transform: scaleX(0); } 39%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+      @keyframes t4 { 0%, 42% { transform: scaleX(0); } 52%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+      @keyframes t5 { 0%, 55% { transform: scaleX(0); } 65%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .badge { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+      .halo { transform-box: fill-box; transform-origin: center; animation: halo 2s ease-out infinite; }
+      @keyframes halo { 0% { transform: scale(0.9); opacity: 0.55; } 100% { transform: scale(1.45); opacity: 0; } }
+      .ecg { fill: none; stroke: #22d3ee; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 300; stroke-dashoffset: 300; animation: ecg 2.6s linear infinite; }
+      @keyframes ecg { 0% { stroke-dashoffset: 300; } 70% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -300; } }
+      .done { opacity: 0; animation: done 8s ease-out infinite; }
+      @keyframes done { 0%, 66% { opacity: 0; } 72%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="20" y="20" width="360" height="360" rx="34" fill="#ecfeff"/>
+
+  <!-- terminal window -->
+  <rect x="38" y="58" width="324" height="250" rx="18" fill="url(#term)"/>
+  <rect x="38" y="58" width="324" height="36" rx="18" fill="#162a40"/>
+  <rect x="38" y="80" width="324" height="14" fill="#162a40"/>
+  <circle cx="62" cy="76" r="5.5" fill="#f87171"/>
+  <circle cx="80" cy="76" r="5.5" fill="#fbbf24"/>
+  <circle cx="98" cy="76" r="5.5" fill="#34d399"/>
+  <text x="200" y="80" fill="#7dd3fc" text-anchor="middle" font-size="11">AutoMedix.java</text>
+
+  <g clip-path="url(#c1)"><text x="58" y="128"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> login --role admin</tspan><tspan fill="#34d399">  ✓</tspan></text></g>
+  <g clip-path="url(#c2)"><text x="58" y="160"><tspan fill="#94a3b8">Symptom:</tspan><tspan fill="#e2e8f0"> chest pain</tspan></text></g>
+  <g clip-path="url(#c3)"><text x="58" y="192"><tspan fill="#22d3ee">→</tspan><tspan fill="#e2e8f0"> Cardiologist matched</tspan></text></g>
+  <g clip-path="url(#c4)"><text x="58" y="224"><tspan fill="#94a3b8">Slot:</tspan><tspan fill="#e2e8f0"> 10:30 AM · Cabin C-12</tspan></text></g>
+  <g clip-path="url(#c5)"><text x="58" y="256"><tspan fill="#34d399">✓ Appointment confirmed</tspan></text></g>
+  <rect class="cursor" x="58" y="270" width="8" height="15" fill="#22d3ee"/>
+
+  <!-- pulse line -->
+  <path class="ecg" d="M74 334 H 160 l8 -14 l10 28 l10 -36 l9 22 H 270"/>
+
+  <!-- medical badge -->
+  <circle class="halo" cx="318" cy="306" r="38" fill="#22d3ee"/>
+  <g class="badge">
+    <circle cx="318" cy="306" r="38" fill="#fff" stroke="#a5f3fc" stroke-width="2"/>
+    <rect x="310" y="286" width="16" height="40" rx="4" fill="url(#cross)"/>
+    <rect x="298" y="298" width="40" height="16" rx="4" fill="url(#cross)"/>
+  </g>
+  <g class="done">
+    <circle cx="346" cy="280" r="11" fill="#16a34a"/>
+    <path d="M341 280 l3.5 3.5 l6.5 -7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

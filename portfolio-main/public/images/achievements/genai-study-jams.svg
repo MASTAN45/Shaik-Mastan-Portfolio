@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Generative AI Study Jams — First to complete</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#03231a"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .prog { stroke-dasharray: 100; animation: prog 6s ease-in-out infinite; }
+      @keyframes prog { 0% { stroke-dashoffset: 100; } 55%, 90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0.5; } }
+      .badge { transform-box: fill-box; transform-origin: center; animation: pop 6s ease-out infinite; }
+      .k1 { animation-delay: 0.6s; } .k2 { animation-delay: 1.4s; } .k3 { animation-delay: 2.2s; } .k4 { animation-delay: 3s; }
+      @keyframes pop { 0% { transform: scale(0.3); opacity: 0; } 8% { transform: scale(1.12); opacity: 1; } 12%, 80% { transform: scale(1); opacity: 1; } 95%, 100% { opacity: 0; } }
+      .spark { transform-box: fill-box; transform-origin: center; animation: spin 8s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .twk { transform-box: fill-box; transform-origin: center; animation: tw 2.4s ease-in-out infinite; }
+      .t2 { animation-delay: 1.2s; }
+      @keyframes tw { 0%, 100% { transform: scale(0.6); opacity: 0.4; } 50% { transform: scale(1); opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- progress ring with sparkle -->
+  <g transform="translate(220 200)">
+    <circle r="120" fill="#ffffff" opacity="0.05"/>
+    <circle r="96" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="14"/>
+    <circle class="prog" r="96" fill="none" stroke="#34d399" stroke-width="14" stroke-linecap="round" pathLength="100" transform="rotate(-90)"/>
+    <path class="spark" d="M0 -46 C6 -10 10 -6 46 0 C10 6 6 10 0 46 C-6 10 -10 6 -46 0 C-10 -6 -6 -10 0 -46 Z" fill="#ffffff"/>
+    <path class="twk" d="M58 -58 C60 -48 62 -46 72 -44 C62 -42 60 -40 58 -30 C56 -40 54 -42 44 -44 C54 -46 56 -48 58 -58 Z" fill="#a7f3d0"/>
+    <path class="twk t2" d="M-60 40 C-58 48 -57 49 -50 51 C-57 53 -58 54 -60 62 C-62 54 -63 53 -70 51 C-63 49 -62 48 -60 40 Z" fill="#fde68a"/>
+  </g>
+
+  <!-- skill badges earned -->
+  <g transform="translate(120 360)">
+    <g class="badge k1"><circle cx="20" cy="20" r="22" fill="#4285f4"/><path d="M10 20 l7 7 13 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="badge k2"><circle cx="76" cy="20" r="22" fill="#ea4335"/><path d="M66 20 l7 7 13 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="badge k3"><circle cx="132" cy="20" r="22" fill="#fbbc04"/><path d="M122 20 l7 7 13 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="badge k4"><circle cx="188" cy="20" r="22" fill="#34a853"/><path d="M178 20 l7 7 13 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+
+  <!-- labels -->
+  <text x="430" y="170" font-size="15" font-weight="700" fill="#6ee7b7" letter-spacing="3">GDG KARE · STUDY JAMS</text>
+  <text x="430" y="220" font-size="38" font-weight="800" fill="#ffffff">Generative AI</text>
+  <text x="430" y="262" font-size="38" font-weight="800" fill="#ffffff">First to Complete</text>
+  <text class="mono" x="430" y="300" font-size="13" fill="#a7f3d0" opacity="0.9">All skill badges · Certified · Swag pack</text>
+  <rect x="430" y="324" width="148" height="32" rx="16" fill="#34d399" opacity="0.18" stroke="#34d399"/>
+  <text class="mono" x="504" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#6ee7b7">100% complete</text>
+</svg>

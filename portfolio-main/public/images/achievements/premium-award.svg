@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>12-Month LinkedIn Premium Award — Microsoft Learn Student Ambassadors</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#062a35"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#c58a1b"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <clipPath id="cc"><rect x="70" y="110" width="320" height="196" rx="18"/></clipPath>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .float { animation: float 5s ease-in-out infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-10px) rotate(-4deg); } }
+      .shine { animation: shine 4s ease-in-out infinite; }
+      @keyframes shine { 0%, 50% { transform: translateX(-260px); opacity: 0; } 60% { opacity: 0.35; } 100% { transform: translateX(380px); opacity: 0; } }
+      .m { opacity: 0.18; animation: fill 6s steps(1) infinite; }
+      @keyframes fill { 0% { opacity: 0.18; } 100% { opacity: 0.18; } }
+      .m1{animation:on 6s infinite 0.0s}.m2{animation:on 6s infinite .3s}.m3{animation:on 6s infinite .6s}.m4{animation:on 6s infinite .9s}
+      .m5{animation:on 6s infinite 1.2s}.m6{animation:on 6s infinite 1.5s}.m7{animation:on 6s infinite 1.8s}.m8{animation:on 6s infinite 2.1s}
+      .m9{animation:on 6s infinite 2.4s}.m10{animation:on 6s infinite 2.7s}.m11{animation:on 6s infinite 3.0s}.m12{animation:on 6s infinite 3.3s}
+      @keyframes on { 0% { opacity: 0.18; } 6%, 85% { opacity: 1; } 100% { opacity: 0.18; } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- premium card -->
+  <g class="float" style="transform-origin: 230px 208px">
+    <rect x="70" y="110" width="320" height="196" rx="18" fill="url(#card)" stroke="url(#gold)" stroke-width="2"/>
+    <g clip-path="url(#cc)"><rect class="shine" x="70" y="80" width="60" height="260" fill="#ffffff" transform="skewX(-20)"/></g>
+    <rect x="96" y="136" width="44" height="32" rx="6" fill="url(#gold)"/>
+    <path d="M96 152 H140 M118 136 V168" stroke="#92400e" stroke-width="1.5" opacity="0.6"/>
+    <text x="364" y="160" text-anchor="end" font-size="14" font-weight="800" fill="url(#gold)" letter-spacing="3">PREMIUM</text>
+    <text class="mono" x="96" y="226" font-size="20" fill="#e5e7eb" letter-spacing="3">•••• •••• •••• MLSA</text>
+    <text class="mono" x="96" y="276" font-size="11" fill="#9ca3af" letter-spacing="2">VALID FOR</text>
+    <text x="96" y="294" font-size="15" font-weight="800" fill="#fde68a">12 MONTHS</text>
+  </g>
+
+  <!-- 12-month grid -->
+  <g transform="translate(440 300)">
+    <rect class="m1"  x="0"   y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m2"  x="48"  y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m3"  x="96"  y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m4"  x="144" y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m5"  x="192" y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m6"  x="240" y="0"  width="40" height="28" rx="6" fill="#22d3ee"/>
+    <rect class="m7"  x="0"   y="36" width="40" height="28" rx="6" fill="#67e8f9"/>
+    <rect class="m8"  x="48"  y="36" width="40" height="28" rx="6" fill="#67e8f9"/>
+    <rect class="m9"  x="96"  y="36" width="40" height="28" rx="6" fill="#67e8f9"/>
+    <rect class="m10" x="144" y="36" width="40" height="28" rx="6" fill="#67e8f9"/>
+    <rect class="m11" x="192" y="36" width="40" height="28" rx="6" fill="#67e8f9"/>
+    <rect class="m12" x="240" y="36" width="40" height="28" rx="6" fill="#fde68a"/>
+  </g>
+
+  <!-- labels -->
+  <text x="440" y="150" font-size="15" font-weight="700" fill="#67e8f9" letter-spacing="3">MICROSOFT LEARN · MLSA</text>
+  <text x="440" y="200" font-size="32" font-weight="800" fill="#ffffff">12-Month Premium</text>
+  <text x="440" y="240" font-size="32" font-weight="800" fill="#ffffff">Award</text>
+  <text class="mono" x="440" y="276" font-size="13" fill="#a5f3fc" opacity="0.9">For active community contribution</text>
+</svg>

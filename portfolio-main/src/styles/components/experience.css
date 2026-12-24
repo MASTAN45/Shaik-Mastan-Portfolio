@@ -1,0 +1,20 @@
+/* Experience section */
+
+/* ════════════════════════════════ EXPERIENCE ════════════════════════════════ */
+.job { margin-bottom: 1.5rem; }
+.job-bar { height: 4px; background: linear-gradient(90deg, var(--c), var(--purple)); }
+.job-body { padding: clamp(1.4rem, 3vw, 2.2rem); }
+.job-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+.job-role { font-family: var(--ff-display); font-weight: 900; font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.25; }
+.job-company { font-size: 0.95rem; color: var(--c); font-weight: 600; margin-top: 0.3rem; display: flex; align-items: center; gap: 0.45rem; }
+.job-company svg { width: 15px; height: 15px; }
+.job-product { font-family: var(--ff-mono); font-size: 0.68rem; color: var(--ink4); margin-top: 0.2rem; }
+.job-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; }
+.job-period { font-family: var(--ff-mono); font-size: 0.72rem; color: var(--ink2); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.3rem 0.75rem; }
+.job-summary { color: var(--ink2); font-size: 0.95rem; line-height: 1.85; margin-bottom: 1.3rem; max-width: 840px; }
+.sub-label { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--ink4); letter-spacing: 0.12em; text-transform: uppercase; margin: 1.8rem 0 1rem; }
+.highlight { background: var(--bg); border-radius: var(--r-md); padding: 1.4rem; display: flex; flex-direction: column; box-shadow: none; }
+.highlight .icon-box { width: 40px; height: 40px; border-radius: 10px; }
+.highlight .icon-box svg { width: 18px; height: 18px; }
+.highlight .card-title { font-size: 1rem; margin-top: 0.85rem; }
+.highlight .card-text { flex: 1; margin-bottom: 0.9rem; font-size: 0.85rem; }

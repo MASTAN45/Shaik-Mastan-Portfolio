@@ -1,0 +1,30 @@
+{
+  "name": "mastan-shaik-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Portfolio of Mastan Shaik, Java Developer specialising in Spring Boot, REST APIs, React and MySQL. Engineering case studies of deployed full-stack projects, professional experience and achievements, built from scratch with React 19 and Vite.",
+  "author": "Shaik Mastan Vali <shaikmastanvali0823@gmail.com>",
+  "homepage": "https://mastanshaik.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MASTAN45/mastan-shaik-portfolio.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "vite": "^6.3.0"
+  }
+}

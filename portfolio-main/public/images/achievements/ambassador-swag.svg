@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Student Ambassador Swag Pack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#be185d"/>
+      <stop offset="1" stop-color="#3b0a24"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .item { animation: up 6s ease-in-out infinite; }
+      .i1 { animation-delay: 0s; } .i2 { animation-delay: 0.25s; } .i3 { animation-delay: 0.5s; } .i4 { animation-delay: 0.75s; } .i5 { animation-delay: 1s; }
+      @keyframes up { 0% { transform: translateY(70px); opacity: 0; } 18%, 85% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(0); opacity: 0; } }
+      .bob { animation: bob 3s ease-in-out infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      .lid { transform-box: fill-box; transform-origin: left bottom; animation: lid 6s ease-in-out infinite; }
+      @keyframes lid { 0% { transform: rotate(0deg); } 12%, 88% { transform: rotate(-24deg); } 100% { transform: rotate(0deg); } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <circle cx="240" cy="220" r="170" fill="#f9a8d4" opacity="0.08"/>
+
+  <!-- items rising out of the box -->
+  <g class="item i1"><g class="bob">
+    <!-- T-shirt -->
+    <path d="M150 120 L178 104 C186 116 210 116 218 104 L246 120 L236 148 L222 142 V206 H174 V142 L160 148 Z" fill="#f9fafb"/>
+    <circle cx="198" cy="160" r="12" fill="#db2777"/>
+  </g></g>
+  <g class="item i2"><g class="bob">
+    <!-- notebook -->
+    <rect x="262" y="96" width="74" height="96" rx="6" fill="#1f2937"/>
+    <rect x="262" y="96" width="12" height="96" rx="3" fill="#db2777"/>
+    <rect x="284" y="118" width="40" height="5" rx="2.5" fill="#f9a8d4"/>
+    <rect x="284" y="130" width="30" height="5" rx="2.5" fill="#9ca3af"/>
+  </g></g>
+  <g class="item i3"><g class="bob">
+    <!-- badge -->
+    <path d="M100 168 V200" stroke="#f9a8d4" stroke-width="4"/>
+    <rect x="76" y="198" width="48" height="62" rx="8" fill="#ffffff"/>
+    <circle cx="100" cy="220" r="10" fill="#db2777"/>
+    <rect x="86" y="238" width="28" height="5" rx="2.5" fill="#9ca3af"/>
+    <rect x="90" y="248" width="20" height="4" rx="2" fill="#cbd5e1"/>
+  </g></g>
+  <g class="item i4"><g class="bob">
+    <!-- stickers -->
+    <circle cx="360" cy="230" r="20" fill="#fbbf24"/>
+    <path d="M352 230 l6 6 11 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="378" y="186" width="34" height="34" rx="8" fill="#60a5fa" transform="rotate(14 395 203)"/>
+    <text x="395" y="210" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" transform="rotate(14 395 203)">&lt;/&gt;</text>
+  </g></g>
+  <g class="item i5"><g class="bob">
+    <!-- certificate scroll -->
+    <rect x="172" y="216" width="120" height="64" rx="6" fill="#fff7ed"/>
+    <rect x="186" y="230" width="92" height="6" rx="3" fill="#be185d"/>
+    <rect x="196" y="244" width="72" height="4" rx="2" fill="#d1d5db"/>
+    <circle cx="270" cy="266" r="8" fill="#f59e0b"/>
+  </g></g>
+
+  <!-- box -->
+  <rect x="110" y="300" width="270" height="120" rx="10" fill="#9d174d"/>
+  <rect x="110" y="300" width="270" height="22" fill="#831843"/>
+  <rect x="232" y="300" width="26" height="120" fill="#f472b6" opacity="0.75"/>
+  <rect class="lid" x="106" y="284" width="140" height="18" rx="5" fill="#be185d"/>
+  <rect x="246" y="284" width="138" height="18" rx="5" fill="#be185d"/>
+  <text x="245" y="384" text-anchor="middle" font-size="16" font-weight="800" fill="#fce7f3" letter-spacing="4">SWAG</text>
+
+  <!-- labels -->
+  <text x="450" y="170" font-size="15" font-weight="700" fill="#f9a8d4" letter-spacing="3">STUDENT AMBASSADOR</text>
+  <text x="450" y="220" font-size="40" font-weight="800" fill="#ffffff">Swag Pack</text>
+  <text x="450" y="258" font-size="19" font-weight="600" fill="#fbcfe8">Mentorship &amp; community impact</text>
+  <text class="mono" x="450" y="296" font-size="13" fill="#fbcfe8" opacity="0.85">T-shirt · Badge · Stickers</text>
+  <text class="mono" x="450" y="316" font-size="13" fill="#fbcfe8" opacity="0.85">Notebook · Certificate</text>
+</svg>

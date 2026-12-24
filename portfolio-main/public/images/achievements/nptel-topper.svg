@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>NPTEL Topper — Soft Skill Development</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0b1a45"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: grow 5s ease-out infinite; }
+      .b2 { animation-delay: 0.3s; } .b3 { animation-delay: 0.6s; }
+      @keyframes grow { 0% { transform: scaleX(0); } 35%, 85% { transform: scaleX(1); } 100% { transform: scaleX(1); opacity: 0.4; } }
+      .medal { transform-origin: 300px 300px; animation: swing 4s ease-in-out infinite; }
+      @keyframes swing { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+      .star { transform-box: fill-box; transform-origin: center; animation: tw 2.4s ease-in-out infinite; }
+      .s2 { animation-delay: 0.8s; } .s3 { animation-delay: 1.6s; }
+      @keyframes tw { 0%, 100% { transform: scale(0.5); opacity: 0.3; } 50% { transform: scale(1.1); opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- certificate -->
+  <g transform="rotate(-3 200 230)">
+    <rect x="60" y="70" width="300" height="320" rx="14" fill="#ffffff"/>
+    <rect x="74" y="84" width="272" height="292" rx="8" fill="none" stroke="#bfdbfe" stroke-width="2"/>
+    <rect x="130" y="110" width="160" height="12" rx="6" fill="#1e3a8a"/>
+    <rect x="160" y="132" width="100" height="7" rx="3.5" fill="#94a3b8"/>
+    <text x="210" y="178" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8" letter-spacing="2">SKILL SCORES</text>
+    <g font-size="11" fill="#475569" class="mono">
+      <text x="98" y="208">Collaboration</text>
+      <text x="98" y="244">Leadership</text>
+      <text x="98" y="280">Adaptability</text>
+    </g>
+    <rect x="98" y="214" width="224" height="8" rx="4" fill="#e2e8f0"/>
+    <rect x="98" y="250" width="224" height="8" rx="4" fill="#e2e8f0"/>
+    <rect x="98" y="286" width="224" height="8" rx="4" fill="#e2e8f0"/>
+    <rect class="bar"    x="98" y="214" width="214" height="8" rx="4" fill="#2563eb"/>
+    <rect class="bar b2" x="98" y="250" width="206" height="8" rx="4" fill="#3b82f6"/>
+    <rect class="bar b3" x="98" y="286" width="218" height="8" rx="4" fill="#60a5fa"/>
+    <rect x="98" y="330" width="90" height="6" rx="3" fill="#cbd5e1"/>
+    <rect x="232" y="330" width="90" height="6" rx="3" fill="#cbd5e1"/>
+  </g>
+
+  <!-- medal -->
+  <g class="medal">
+    <path d="M276 190 L300 300 L324 190 Z" fill="#1e40af"/>
+    <path d="M300 190 L288 300 H312 Z" fill="#93c5fd" opacity="0.6"/>
+    <circle cx="300" cy="320" r="46" fill="url(#gold)" stroke="#fff7d6" stroke-width="4"/>
+    <text x="300" y="316" text-anchor="middle" font-size="13" font-weight="800" fill="#7c2d12" letter-spacing="1">TOP</text>
+    <text x="300" y="336" text-anchor="middle" font-size="13" font-weight="800" fill="#7c2d12" letter-spacing="1">SCORER</text>
+  </g>
+
+  <path class="star"    d="M420 90 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2 z" fill="#fde68a"/>
+  <path class="star s2" d="M720 120 l4 9 10 1 -7 7 2 10 -9 -5 -9 5 2 -10 -7 -7 10 -1 z" fill="#fde68a"/>
+  <path class="star s3" d="M690 400 l4 9 10 1 -7 7 2 10 -9 -5 -9 5 2 -10 -7 -7 10 -1 z" fill="#93c5fd"/>
+
+  <!-- labels -->
+  <text x="440" y="200" font-size="15" font-weight="700" fill="#93c5fd" letter-spacing="3">NPTEL · COURSE TOPPER</text>
+  <text x="440" y="248" font-size="36" font-weight="800" fill="#ffffff">Soft Skill</text>
+  <text x="440" y="290" font-size="36" font-weight="800" fill="#ffffff">Development</text>
+  <text class="mono" x="440" y="328" font-size="13" fill="#bfdbfe" opacity="0.9">Collaboration · Leadership · Adaptability</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>HigherEd IQ Quest — 2nd Prize</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#1e0b45"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.5" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <clipPath id="disc"><circle cx="230" cy="210" r="86"/></clipPath>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .medal { animation: bob 4s ease-in-out infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      .shine { animation: shine 3.5s ease-in-out infinite; }
+      @keyframes shine { 0%, 55% { transform: translateX(-150px); opacity: 0; } 65% { opacity: 0.9; } 100% { transform: translateX(150px); opacity: 0; } }
+      .ring { transform-origin: 230px 210px; animation: spin 18s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .q { animation: rise 6s ease-in infinite; opacity: 0; }
+      .q2 { animation-delay: -2s; } .q3 { animation-delay: -4s; }
+      @keyframes rise { 0% { transform: translateY(40px); opacity: 0; } 20% { opacity: 0.8; } 100% { transform: translateY(-140px); opacity: 0; } }
+      .coin { animation: flip 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .co2 { animation-delay: 0.5s; }
+      @keyframes flip { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.25); } }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- rising question marks: quiz theme -->
+  <g font-size="34" font-weight="800" fill="#c4b5fd">
+    <text class="q"    x="70"  y="330">?</text>
+    <text class="q q2" x="380" y="360">?</text>
+    <text class="q q3" x="110" y="400">!</text>
+  </g>
+
+  <!-- laurel ring -->
+  <g class="ring" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 10">
+    <circle cx="230" cy="210" r="122"/>
+  </g>
+
+  <!-- medal -->
+  <g class="medal">
+    <path d="M196 40 L230 130 L264 40 Z" fill="#7c3aed"/>
+    <path d="M230 40 L216 130 H244 Z" fill="#c4b5fd" opacity="0.5"/>
+    <circle cx="230" cy="210" r="86" fill="url(#silver)" stroke="#ede9fe" stroke-width="5"/>
+    <circle cx="230" cy="210" r="68" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <text x="230" y="238" text-anchor="middle" font-size="80" font-weight="800" fill="#4c1d95">2</text>
+    <g clip-path="url(#disc)"><rect class="shine" x="200" y="110" width="30" height="200" fill="#ffffff" transform="skewX(-20)"/></g>
+  </g>
+
+  <!-- cash prize coins -->
+  <g transform="translate(330 320)">
+    <g class="coin"><circle cx="0" cy="0" r="22" fill="#fbbf24" stroke="#fde68a" stroke-width="3"/><text x="0" y="8" text-anchor="middle" font-size="22" font-weight="800" fill="#92400e">₹</text></g>
+    <g class="coin co2"><circle cx="40" cy="22" r="18" fill="#f59e0b" stroke="#fde68a" stroke-width="3"/><text x="40" y="29" text-anchor="middle" font-size="18" font-weight="800" fill="#92400e">₹</text></g>
+  </g>
+
+  <!-- labels -->
+  <text x="450" y="180" font-size="15" font-weight="700" fill="#c4b5fd" letter-spacing="3">HIGHERED IQ QUEST</text>
+  <text x="450" y="230" font-size="44" font-weight="800" fill="#ffffff">2nd Prize</text>
+  <text x="450" y="268" font-size="19" font-weight="600" fill="#ddd6fe">Competition runner-up</text>
+  <text class="mono" x="450" y="306" font-size="13" fill="#ddd6fe" opacity="0.85">Certificate of appreciation · Prize</text>
+</svg>
