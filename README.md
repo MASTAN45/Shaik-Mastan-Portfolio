@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:db2777&height=200&section=header&text=Mastan%20Shaik&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Portfolio%20v2%20%E2%80%94%20Engineered%2C%20not%20templated&descAlignY=60&descSize=18" width="100%" alt="Mastan Shaik banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:db2777&height=200&section=header&text=Mastan%20Shaik&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Java%20Developer%20%C2%B7%20Building%20Software%20That%20Ships&descAlignY=60&descSize=18" width="100%" alt="Mastan Shaik banner"/>
 
 <a href="https://mastanshaik-portfolio.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=Java+Developer+%E2%98%95;Spring+Boot+%2B+REST+APIs+%F0%9F%94%8C;React+%2B+MySQL+Full-Stack+%E2%9A%A1;Open+to+Java+Developer+roles+%F0%9F%9A%80" alt="Typing roles"/>
